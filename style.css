@@ -1,0 +1,68 @@
+/* Reset sederhana */
+body, h1, p, a {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Layout utama */
+body {
+    background: #f5f5f5;
+    color: #333;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Judul */
+h1 {
+    margin-top: 40px;
+    font-size: 2rem;
+    color: #ff6600; /* Sesuaikan dengan theme_color manifest */
+}
+
+/* Paragraf */
+p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Link */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+a:hover {
+    background: #e05500;
+}
+
+/* Offline page styling */
+.offline-message {
+    margin-top: 40px;
+    font-size: 1.2rem;
+    color: #cc0000;
+}
+
+.container {
+    margin-top: 60px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 22px;
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+}
+
+.btn:hover {
+    background: #e05500;
+}
